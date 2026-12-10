@@ -1,0 +1,4 @@
+# 便携构建：静态链接 CRT，产出的 exe 无需额外安装 VC++ 运行库。
+# 依赖的 WebView2 运行时在 Win10/11 已内置。
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
